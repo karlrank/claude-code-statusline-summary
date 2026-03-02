@@ -1,0 +1,35 @@
+{
+  "name": "claude-code-statusline-summary",
+  "version": "1.0.0",
+  "description": "AI-powered statusline for Claude Code with session summaries, context tracking, and git diff stats",
+  "type": "module",
+  "bin": {
+    "claude-code-statusline-summary": "./src/index.js"
+  },
+  "files": [
+    "src/",
+    "templates/"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "statusline",
+    "status-bar",
+    "ai-summary",
+    "developer-tools",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "dependencies": {
+    "@clack/prompts": "^0.10.0",
+    "picocolors": "^1.1.1"
+  }
+}
